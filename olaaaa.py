@@ -63,77 +63,77 @@ col1, col2, col3 = st.columns(3)
 
 # --- FILA 1 ---
 with col1:
-    st.image("gato feliz.jpg", caption="Gato feliz 😊", use_container_width=True)
+    st.image("gato feliz.jpg", caption="tqm", use_container_width=True)
     if st.button("😊 Gato feliz", use_container_width=True):
         enviar_alerta("😊 Leo se siente: Tranquilo y feliz (Gato feliz).")
         st.success("¡Enviado a Karla!")
 
 with col2:
-    st.image("gato asi de ahh.jpg", caption="Gato aaaaahhh 🤪", use_container_width=True)
+    st.image("gato asi de ahh.jpg", caption="Sobreestimuladooo", use_container_width=True)
     if st.button("🤪 Gato aaaaahhh", use_container_width=True):
         enviar_alerta("🤪 Leo se siente: Sobreestimulado (Gato aaaaahhh).")
         st.warning("¡Enviado a Karla!")
 
 with col3:
-    st.image("gato pispe.jpg", caption="Gato pispe 😢", use_container_width=True)
+    st.image("gato pispe.jpg", caption="sí abrazo", use_container_width=True)
     if st.button("😢 Gato pispe", use_container_width=True):
         enviar_alerta("😢 Leo se siente: Pispe / abrumado, necesita espacio o abrazo.")
         st.error("¡Enviado a Karla!")
 
 # --- FILA 2 ---
 with col1:
-    st.image("gato sorprendido.jpg", caption="Gato sorprendido 😲", use_container_width=True)
+    st.image("gato sorprendido.jpg", caption="Gato sorprendido ", use_container_width=True)
     if st.button("😲 Gato sorprendido", use_container_width=True):
         enviar_alerta("😲 Leo se siente: Sorprendido.")
         st.warning("¡Enviado a Karla!")
 
 with col2:
-    st.image("gato escucha musica.jpg", caption="Gato música 🎧", use_container_width=True)
+    st.image("gato escucha musica.jpg", caption="me relajooo", use_container_width=True)
     if st.button("🎧 Gato música", use_container_width=True):
         enviar_alerta("🎧 Leo está: Escuchando música / Regulándose.")
         st.info("¡Enviado a Karla!")
 
 with col3:
-    st.image("gato dormido.png", caption="Gato dormido 😴", use_container_width=True)
+    st.image("gato dormido.png", caption="descansando/necesito calma", use_container_width=True)
     if st.button("😴 Gato dormido", use_container_width=True):
         enviar_alerta("😴 Leo está: Descansando, necesita calma.")
         st.info("¡Enviado a Karla!")
 
 # --- FILA 3 ---
 with col1:
-    st.image("gato cansado.jpg", caption="Gato cansado 😩", use_container_width=True)
+    st.image("gato cansado.jpg", caption="quiero descansar", use_container_width=True)
     if st.button("😩 Gato cansado", use_container_width=True):
         enviar_alerta("😩 Leo se siente: Cansado, con poca batería.")
         st.warning("¡Enviado a Karla!")
 
 with col2:
-    st.image("gato asustado.jpg", caption="Gato asustado 😨", use_container_width=True)
+    st.image("gato asustado.jpg", caption="asustado/ansioso", use_container_width=True)
     if st.button("😨 Gato asustado", use_container_width=True):
         enviar_alerta("😨 Leo se siente: Asustado / Ansioso.")
         st.error("¡Enviado a Karla!")
 
 with col3:
-    st.image("gato aburrido.jpg", caption="Gato aburrido 😑", use_container_width=True)
+    st.image("gato aburrido.jpg", caption="Gato aburrido ", use_container_width=True)
     if st.button("😑 Gato aburrido", use_container_width=True):
         enviar_alerta("😑 Leo se siente: Aburrido.")
         st.warning("¡Enviado a Karla!")
 
 # --- FILA 4 ---
 with col1:
-    st.image("gato nojado.jpg", caption="Gato enojado 😡", use_container_width=True)
+    st.image("gato nojado.jpg", caption="dame unos momentos", use_container_width=True)
     if st.button("😡 Gato enojado", use_container_width=True):
         enviar_alerta("😡 Leo se siente: Enojado. Dale unos momentos.")
         st.error("¡Enviado a Karla!")
 
 with col2:
-    st.image("gato triste.jpg", caption="Gato triste 😭", use_container_width=True)
+    st.image("gato triste.jpg", caption="no me toques, necesito espacio", use_container_width=True)
     if st.button("😭 Gato triste", use_container_width=True):
         enviar_alerta("😭 Leo se siente: Muy triste.")
         st.error("¡Enviado a Karla!")
 
 with col3:
     st.image("gato asii.jpg", caption="Gato asiiii 🤪", use_container_width=True)
-    if st.button("🤪 Gato asiiii", use_container_width=True):
+    if st.button("te dire que pasa pero espera", use_container_width=True):
         enviar_alerta("🤪 Leo se siente: Asiiii (Raro/Saturado).")
         st.info("¡Enviado a Karla!")
 
