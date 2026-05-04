@@ -40,7 +40,7 @@ def configurar_fondo(imagen):
     except FileNotFoundError:
         st.warning("⚠️ Asegúrate de tener la imagen de fondo como 'olaaa.jpg' en esta carpeta.")
 
-configurar_fondo('Documents/gatos/olaaa.jpg')
+configurar_fondo('olaaa.jpg')
 
 # --- TÍTULO Y MENSAJE PERSONALIZADO ---
 st.title("🐾 Mi Comunicador de Gatitos")
